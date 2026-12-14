@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore historical paintings, artists, and classical visual art movements.">
+    <title>Contact | The Art of Yesterday</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            The Art of Yesterday
+            <small>A journal of classical visual arts<br><span style="font-size: 7px;">Hehe <3</span></small>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Art Forms</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<main>
+    <section class="page-intro">
+        <div class="container">
+            <p class="eyebrow">Letters from visitors</p>
+            <h1>Get in Touch</h1>
+            <p>Share a favorite artist, ask a question, or tell us which artwork caught your attention.</p>
+        </div>
+    </section>
+
+    <section class="container form-layout">
+        <aside class="contact-panel">
+            <h2>Contact details</h2>
+            <p><strong>Project:</strong><br>The Art of Yesterday</p>
+            <p><strong>Address:</strong><br>Tagbilaran City, Bohol, Philippines</p>
+            <p><strong>Email:</strong><br>antopina.alyana_ruby@hnu.edu.ph</p>
+            <p><strong>Phone:</strong><br>+63 960 434 8597</p>
+            <p class="notice">Just email me, and I will answer!<br><span style="font-size: 7px;">Just kidding, I don't even open my emails lol</span> :3</p>
+        </aside>
+
+        <form class="contact-form" action="#" method="get">
+            <div class="form-row">
+                <label for="visitor-name">Your name</label>
+                <input type="text" id="visitor-name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="visitor-email">Email address</label>
+                <input type="email" id="visitor-email" name="email" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-row">
+                <label for="interest">Which subject interests you most?</label>
+                <select id="interest" name="interest" required>
+                    <option value="">Choose a subject</option>
+                    <option value="renaissance">Renaissance painting</option>
+                    <option value="baroque">Baroque art</option>
+                    <option value="romanticism">Romanticism</option>
+                    <option value="impressionism">Impressionism</option>
+                    <option value="other">Other visual arts</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="visitor-message">Your message</label>
+                <textarea id="visitor-message" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button class="button" type="submit">Submit message</button>
+            <p class="gallery-tip">This is for display purposes ONLY btw.</p>
+        </form>
+    </section>
+</main>
+    <footer class="site-footer">
+        <p>&copy; 2026 The Art of Yesterday</p>
+        <p>An independent introduction to the beauty and history of visual art.</p>
+    </footer>
+</body>
+</html>
